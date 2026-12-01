@@ -1,1 +1,1 @@
-I like building products from zero to one and seeing people get value from them. Most of what I build is applied AI.
+I like building products that people get value from. Most of what I build is applied AI.
